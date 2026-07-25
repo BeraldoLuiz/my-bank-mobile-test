@@ -1,0 +1,59 @@
+[tool.poetry]
+name = "my-bank-mobile-test"
+version = "0.1.0"
+description = "Testes automatizados do aplicativo mobile Android do my-bank"
+authors = ["Beraldo <beraldo.qatech@gmail.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pytest = "^8.0.2"
+requests = "^2.31.0"
+flake8 = "^7.0.0"
+black = "^24.10.0"
+python-dotenv = "^1.0.1"
+pytest-xdist = "^3.5.0"
+invoke = "^2.2.0"
+allure-pytest = "^2.13.2"
+isort = "^5.13.2"
+pytest-rerunfailures = "^14.0"
+tenacity = "^8.2.3"
+babel = "^2.14.0"
+pre-commit = "^4.0.1"
+setuptools = "^75.3.0"
+brutils = "^2.2.0"
+appium-python-client = "^4.5.0"
+selenium = "^4.28.1"
+faker = "^36.1.0"
+brcode = "^1.2"
+
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.isort]
+profile = "black"
+line_length = 120
+
+[tool.black]
+line-length = 120
+include = '\.pyi?$'
+exclude = '''
+/(
+    \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | _build
+  | buck-out
+  | build
+  | dist
+)/
+'''
+
+[tool.interrogate]
+ignore-module = true

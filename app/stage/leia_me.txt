@@ -1,0 +1,1 @@
+Coloque dentro dessa pasta o arquivo APK versões stage/debug que executam utilizando o ambiente de stage
