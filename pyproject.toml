@@ -22,11 +22,9 @@ tenacity = "^8.2.3"
 babel = "^2.14.0"
 pre-commit = "^4.0.1"
 setuptools = "^75.3.0"
-brutils = "^2.2.0"
 appium-python-client = "^4.5.0"
 selenium = "^4.28.1"
 faker = "^36.1.0"
-brcode = "^1.2"
 
 
 

@@ -8,7 +8,6 @@ import shutil
 import subprocess
 from os import environ, getenv
 from pathlib import Path
-from time import tzset
 
 import allure
 import pytest
@@ -31,7 +30,6 @@ def pytest_configure(config):
     """
 
     define_envs(config)
-    tzset()
 
 
 def define_envs(config):
@@ -48,7 +46,6 @@ def define_envs(config):
     environ.update(
         {
             "ENVIRONMENT": environment,
-            "TZ": "America/Sao_Paulo",
             "APP_PACKAGE": APP_PACKAGE[environment],
             "APP_PATH": load_app_path(environment),
         }

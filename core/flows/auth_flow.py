@@ -9,7 +9,7 @@ from core.pages.dashboard_page import DashboardPage
 from core.pages.login_page import LoginPage
 from core.pages.signup_page import SignupPage
 
-_faker = Faker("pt_BR")
+_faker = Faker()
 
 
 @dataclass
